@@ -1,0 +1,73 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: linear-gradient(#1e194c, #50498e);
+    background-attachment: fixed;
+}
+
+.thirdpage-container {
+    width: 32%;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    background: white;
+    color: black;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+h4 {
+    font-weight: 500;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+hr {
+    margin: 15px 0;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+label {
+    font-size: 14px;
+}
+
+.textabove {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.backbtn {
+    background-color: #ccc;
+    color: black;
+}
+
+.submitbtn {
+    background-color: #16AA52;
+    color: white;
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.checkbox-group {
+    display: flex;
+    gap: 60px;
+}
