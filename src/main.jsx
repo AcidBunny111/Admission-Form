@@ -6,7 +6,7 @@ import { FormProvider } from './components/context/FormContext.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter basename='/Admission-Form'>
+    <BrowserRouter>
       <FormProvider>
         <App />
       </FormProvider>
